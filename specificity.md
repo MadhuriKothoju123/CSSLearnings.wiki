@@ -21,4 +21,18 @@ p.dog-name → 0-0-1-1 (1 element + 1 class selector = 11 points).
 p.dog-name { color: green; } wins because it has the highest specificity of 11 points.
 .dog-name only has 10 points, and p only has 1 point.
 So, the color applied to the <p class="dog-name"> element will be green.
+* If two rules have the same specificity, the one that appears last in the CSS file takes precedence.
+
+Example:
+
+css
+Copy code
+p.dog-name {
+  color: green;
+}
+
+p.dog-name {
+  color: blue;
+}
+In this case, the second rule wins, and the color will be blue.
 
